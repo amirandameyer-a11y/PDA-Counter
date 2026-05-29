@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Barcode lines (Color: #002204) -->
+    <path
+        android:fillColor="#002204"
+        android:pathData="M28,28 h5 v52 h-5 z M37,28 h2 v52 h-2 z M43,28 h8 v52 h-8 z M55,28 h2 v52 h-2 z M61,28 h5 v52 h-5 z M70,28 h10 v52 h-10 z" />
+    
+    <!-- Red glowing laser line (Color: #E53935) -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M24,52 h60 v4 h-60 z" />
+</vector>

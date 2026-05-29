@@ -1,0 +1,8 @@
+{
+  "name": "PDA Counter",
+  "description": "App para gerenciamento de equipes de alta performance",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
